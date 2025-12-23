@@ -1,0 +1,17 @@
+{
+  "name": "Discount options",
+  "description": "",
+  "title": "Discount that applies to products",
+  "loading": "Loading...",
+  "percentage": {
+    "Product": "Product discount",
+    "Order": "Order discount",
+    "Shipping": "Shipping discount"
+  },
+  "collections": {
+    "buttonLabel": "Choose collections",
+    "allProducts": "All products",
+    "collections": "Collections",
+    "appliesTo": "Applies to"
+  }
+}
